@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<Config xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <firstIndex>0</firstIndex>
+  <lastIndex>6</lastIndex>
+  <inDir>data/drinking</inDir>
+  <fileNamePrefix>mesh_0</fileNamePrefix>
+  <outDir>data/drinking-max-1000</outDir>
+  <volumeGridResolution>512</volumeGridResolution>
+  <pointCount>1000</pointCount>
+  <gradientThreshold>0.0001</gradientThreshold>
+  <smoothSigma>0.1</smoothSigma>
+  <smoothSigma2>0.1</smoothSigma2>
+  <falloffStrength>0.05</falloffStrength>
+  <applySmooth>1</applySmooth>
+  <applyLloyd>1</applyLloyd>
+</Config>

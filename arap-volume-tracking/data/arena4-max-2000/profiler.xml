@@ -1,0 +1,251 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<profiler>
+  <record name="Frame" param="Frame" timestamp="250520:13:23:59.51">
+    <start provider="ProfilerTotalTimeProvider" value="0" />
+    <record name="Preprocess" param="Preprocess" timestamp="250520:13:23:59.51">
+      <record name="Building volume grid" timestamp="250520:13:23:59.51">
+        <finished provider="ProfilerTimeIntervalProvider" value="2884" />
+      </record>
+      <record name="Lloyd" timestamp="250520:13:24:02.40">
+        <finished provider="ProfilerTimeIntervalProvider" value="7443" />
+      </record>
+      <finished provider="ProfilerTimeIntervalProvider" value="10329" />
+    </record>
+    <record name="Tracking" timestamp="250520:13:24:09.84">
+      <finished provider="ProfilerTimeIntervalProvider" value="13" />
+    </record>
+    <finished provider="ProfilerTimeIntervalProvider" value="10405" />
+    <finished provider="ProfilerTotalTimeProvider" value="10.4" />
+  </record>
+  <record name="Frame" param="Frame" timestamp="250520:13:24:09.92">
+    <start provider="ProfilerTotalTimeProvider" value="10.4" />
+    <record name="Preprocess" param="Preprocess" timestamp="250520:13:24:09.92">
+      <record name="Building volume grid" timestamp="250520:13:24:09.92">
+        <finished provider="ProfilerTimeIntervalProvider" value="2851" />
+      </record>
+      <finished provider="ProfilerTimeIntervalProvider" value="2851" />
+    </record>
+    <record name="Tracking" timestamp="250520:13:24:12.77">
+      <record name="Extrapolating" timestamp="250520:13:24:12.78">
+        <finished provider="ProfilerTimeIntervalProvider" value="0" />
+      </record>
+      <record name="Presmoothing" timestamp="250520:13:24:12.78">
+        <finished provider="ProfilerTimeIntervalProvider" value="131" />
+      </record>
+      <record name="Optimization" timestamp="250520:13:24:12.91">
+        <finished provider="ProfilerTimeIntervalProvider" value="832" />
+      </record>
+      <record name="Affinity update" timestamp="250520:13:24:13.75">
+        <finished provider="ProfilerTimeIntervalProvider" value="2214" />
+      </record>
+      <finished provider="ProfilerTimeIntervalProvider" value="3197" />
+    </record>
+    <finished provider="ProfilerTimeIntervalProvider" value="6113" />
+    <finished provider="ProfilerTotalTimeProvider" value="16.5" />
+  </record>
+  <record name="Frame" param="Frame" timestamp="250520:13:24:16.03">
+    <start provider="ProfilerTotalTimeProvider" value="16.5" />
+    <record name="Preprocess" param="Preprocess" timestamp="250520:13:24:16.03">
+      <record name="Building volume grid" timestamp="250520:13:24:16.03">
+        <finished provider="ProfilerTimeIntervalProvider" value="2911" />
+      </record>
+      <finished provider="ProfilerTimeIntervalProvider" value="2911" />
+    </record>
+    <record name="Tracking" timestamp="250520:13:24:18.95">
+      <record name="Extrapolating" timestamp="250520:13:24:18.95">
+        <finished provider="ProfilerTimeIntervalProvider" value="0" />
+      </record>
+      <record name="Presmoothing" timestamp="250520:13:24:18.95">
+        <finished provider="ProfilerTimeIntervalProvider" value="76" />
+      </record>
+      <record name="Optimization" timestamp="250520:13:24:19.02">
+        <finished provider="ProfilerTimeIntervalProvider" value="1239" />
+      </record>
+      <record name="Affinity update" timestamp="250520:13:24:20.28">
+        <finished provider="ProfilerTimeIntervalProvider" value="2554" />
+      </record>
+      <finished provider="ProfilerTimeIntervalProvider" value="3889" />
+    </record>
+    <finished provider="ProfilerTimeIntervalProvider" value="6865" />
+    <finished provider="ProfilerTotalTimeProvider" value="23.4" />
+  </record>
+  <record name="Frame" param="Frame" timestamp="250520:13:24:22.90">
+    <start provider="ProfilerTotalTimeProvider" value="23.4" />
+    <record name="Preprocess" param="Preprocess" timestamp="250520:13:24:22.90">
+      <record name="Building volume grid" timestamp="250520:13:24:22.90">
+        <finished provider="ProfilerTimeIntervalProvider" value="2751" />
+      </record>
+      <finished provider="ProfilerTimeIntervalProvider" value="2751" />
+    </record>
+    <record name="Tracking" timestamp="250520:13:24:25.65">
+      <record name="Extrapolating" timestamp="250520:13:24:25.65">
+        <finished provider="ProfilerTimeIntervalProvider" value="0" />
+      </record>
+      <record name="Presmoothing" timestamp="250520:13:24:25.65">
+        <finished provider="ProfilerTimeIntervalProvider" value="77" />
+      </record>
+      <record name="Optimization" timestamp="250520:13:24:25.73">
+        <finished provider="ProfilerTimeIntervalProvider" value="1368" />
+      </record>
+      <record name="Affinity update" timestamp="250520:13:24:27.11">
+        <finished provider="ProfilerTimeIntervalProvider" value="2434" />
+      </record>
+      <finished provider="ProfilerTimeIntervalProvider" value="3895" />
+    </record>
+    <finished provider="ProfilerTimeIntervalProvider" value="6705" />
+    <finished provider="ProfilerTotalTimeProvider" value="30.1" />
+  </record>
+  <record name="Frame" param="Frame" timestamp="250520:13:24:29.60">
+    <start provider="ProfilerTotalTimeProvider" value="30.1" />
+    <record name="Preprocess" param="Preprocess" timestamp="250520:13:24:29.60">
+      <record name="Building volume grid" timestamp="250520:13:24:29.60">
+        <finished provider="ProfilerTimeIntervalProvider" value="2785" />
+      </record>
+      <finished provider="ProfilerTimeIntervalProvider" value="2785" />
+    </record>
+    <record name="Tracking" timestamp="250520:13:24:32.39">
+      <record name="Extrapolating" timestamp="250520:13:24:32.39">
+        <finished provider="ProfilerTimeIntervalProvider" value="0" />
+      </record>
+      <record name="Presmoothing" timestamp="250520:13:24:32.39">
+        <finished provider="ProfilerTimeIntervalProvider" value="75" />
+      </record>
+      <record name="Optimization" timestamp="250520:13:24:32.47">
+        <finished provider="ProfilerTimeIntervalProvider" value="1173" />
+      </record>
+      <record name="Affinity update" timestamp="250520:13:24:33.66">
+        <finished provider="ProfilerTimeIntervalProvider" value="2585" />
+      </record>
+      <finished provider="ProfilerTimeIntervalProvider" value="3853" />
+    </record>
+    <finished provider="ProfilerTimeIntervalProvider" value="6702" />
+    <finished provider="ProfilerTotalTimeProvider" value="36.8" />
+  </record>
+  <record name="Frame" param="Frame" timestamp="250520:13:24:36.31">
+    <start provider="ProfilerTotalTimeProvider" value="36.8" />
+    <record name="Preprocess" param="Preprocess" timestamp="250520:13:24:36.31">
+      <record name="Building volume grid" timestamp="250520:13:24:36.31">
+        <finished provider="ProfilerTimeIntervalProvider" value="2799" />
+      </record>
+      <finished provider="ProfilerTimeIntervalProvider" value="2799" />
+    </record>
+    <record name="Tracking" timestamp="250520:13:24:39.11">
+      <record name="Extrapolating" timestamp="250520:13:24:39.11">
+        <finished provider="ProfilerTimeIntervalProvider" value="0" />
+      </record>
+      <record name="Presmoothing" timestamp="250520:13:24:39.11">
+        <finished provider="ProfilerTimeIntervalProvider" value="81" />
+      </record>
+      <record name="Optimization" timestamp="250520:13:24:39.19">
+        <finished provider="ProfilerTimeIntervalProvider" value="702" />
+      </record>
+      <record name="Affinity update" timestamp="250520:13:24:39.91">
+        <finished provider="ProfilerTimeIntervalProvider" value="2225" />
+      </record>
+      <finished provider="ProfilerTimeIntervalProvider" value="3025" />
+    </record>
+    <finished provider="ProfilerTimeIntervalProvider" value="5888" />
+    <finished provider="ProfilerTotalTimeProvider" value="42.7" />
+  </record>
+  <record name="Frame" param="Frame" timestamp="250520:13:24:42.20">
+    <start provider="ProfilerTotalTimeProvider" value="42.7" />
+    <record name="Preprocess" param="Preprocess" timestamp="250520:13:24:42.20">
+      <record name="Building volume grid" timestamp="250520:13:24:42.20">
+        <finished provider="ProfilerTimeIntervalProvider" value="2855" />
+      </record>
+      <finished provider="ProfilerTimeIntervalProvider" value="2855" />
+    </record>
+    <record name="Tracking" timestamp="250520:13:24:45.05">
+      <record name="Extrapolating" timestamp="250520:13:24:45.05">
+        <finished provider="ProfilerTimeIntervalProvider" value="0" />
+      </record>
+      <record name="Presmoothing" timestamp="250520:13:24:45.05">
+        <finished provider="ProfilerTimeIntervalProvider" value="80" />
+      </record>
+      <record name="Optimization" timestamp="250520:13:24:45.13">
+        <finished provider="ProfilerTimeIntervalProvider" value="2511" />
+      </record>
+      <record name="Affinity update" timestamp="250520:13:24:47.66">
+        <finished provider="ProfilerTimeIntervalProvider" value="2235" />
+      </record>
+      <finished provider="ProfilerTimeIntervalProvider" value="4842" />
+    </record>
+    <finished provider="ProfilerTimeIntervalProvider" value="7765" />
+    <finished provider="ProfilerTotalTimeProvider" value="50.5" />
+  </record>
+  <record name="Frame" param="Frame" timestamp="250520:13:24:49.96">
+    <start provider="ProfilerTotalTimeProvider" value="50.5" />
+    <record name="Preprocess" param="Preprocess" timestamp="250520:13:24:49.96">
+      <record name="Building volume grid" timestamp="250520:13:24:49.96">
+        <finished provider="ProfilerTimeIntervalProvider" value="2828" />
+      </record>
+      <finished provider="ProfilerTimeIntervalProvider" value="2828" />
+    </record>
+    <record name="Tracking" timestamp="250520:13:24:52.79">
+      <record name="Extrapolating" timestamp="250520:13:24:52.79">
+        <finished provider="ProfilerTimeIntervalProvider" value="0" />
+      </record>
+      <record name="Presmoothing" timestamp="250520:13:24:52.79">
+        <finished provider="ProfilerTimeIntervalProvider" value="78" />
+      </record>
+      <record name="Optimization" timestamp="250520:13:24:52.87">
+        <finished provider="ProfilerTimeIntervalProvider" value="1162" />
+      </record>
+      <record name="Affinity update" timestamp="250520:13:24:54.05">
+        <finished provider="ProfilerTimeIntervalProvider" value="2197" />
+      </record>
+      <finished provider="ProfilerTimeIntervalProvider" value="3455" />
+    </record>
+    <finished provider="ProfilerTimeIntervalProvider" value="6351" />
+    <finished provider="ProfilerTotalTimeProvider" value="56.8" />
+  </record>
+  <record name="Frame" param="Frame" timestamp="250520:13:24:56.31">
+    <start provider="ProfilerTotalTimeProvider" value="56.8" />
+    <record name="Preprocess" param="Preprocess" timestamp="250520:13:24:56.31">
+      <record name="Building volume grid" timestamp="250520:13:24:56.31">
+        <finished provider="ProfilerTimeIntervalProvider" value="2782" />
+      </record>
+      <finished provider="ProfilerTimeIntervalProvider" value="2782" />
+    </record>
+    <record name="Tracking" timestamp="250520:13:24:59.09">
+      <record name="Extrapolating" timestamp="250520:13:24:59.10">
+        <finished provider="ProfilerTimeIntervalProvider" value="0" />
+      </record>
+      <record name="Presmoothing" timestamp="250520:13:24:59.10">
+        <finished provider="ProfilerTimeIntervalProvider" value="75" />
+      </record>
+      <record name="Optimization" timestamp="250520:13:24:59.17">
+        <finished provider="ProfilerTimeIntervalProvider" value="2359" />
+      </record>
+      <record name="Affinity update" timestamp="250520:13:25:01.55">
+        <finished provider="ProfilerTimeIntervalProvider" value="2595" />
+      </record>
+      <finished provider="ProfilerTimeIntervalProvider" value="5047" />
+    </record>
+    <finished provider="ProfilerTimeIntervalProvider" value="7892" />
+    <finished provider="ProfilerTotalTimeProvider" value="64.7" />
+  </record>
+  <record name="Frame" param="Frame" timestamp="250520:13:25:04.20">
+    <start provider="ProfilerTotalTimeProvider" value="64.7" />
+    <record name="Preprocess" param="Preprocess" timestamp="250520:13:25:04.20">
+      <record name="Building volume grid" timestamp="250520:13:25:04.20">
+        <finished provider="ProfilerTimeIntervalProvider" value="2821" />
+      </record>
+      <finished provider="ProfilerTimeIntervalProvider" value="2821" />
+    </record>
+    <record name="Tracking" timestamp="250520:13:25:07.03">
+      <record name="Extrapolating" timestamp="250520:13:25:07.03">
+        <finished provider="ProfilerTimeIntervalProvider" value="0" />
+      </record>
+      <record name="Presmoothing" timestamp="250520:13:25:07.03">
+        <finished provider="ProfilerTimeIntervalProvider" value="76" />
+      </record>
+      <record name="Optimization" timestamp="250520:13:25:07.10">
+        <finished provider="ProfilerTimeIntervalProvider" value="2410" />
+      </record>
+      <finished provider="ProfilerTimeIntervalProvider" value="2503" />
+    </record>
+    <finished provider="ProfilerTimeIntervalProvider" value="5382" />
+    <finished provider="ProfilerTotalTimeProvider" value="70.1" />
+  </record>
+</profiler>
